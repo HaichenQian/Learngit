@@ -1,0 +1,3 @@
+Done	Review Fuctions	The use of functions
+Pending	Practice Dictionary	How to use dictionary to build tasks
+Pending	Leetcode Practice	Prcatice Leetcode Hot 100 to improve coding skill
